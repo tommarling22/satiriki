@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Satiriki postcards</title>
+</head>
+<body style="margin: 0;">
+
+  <!-- Mirador draws itself inside this box, which fills the whole window -->
+  <div id="viewer" style="position: absolute; inset: 0;"></div>
+
+  <!-- The Mirador viewer program (version 4.3.0), kept in this folder -->
+  <script src="mirador.min.js"></script>
+
+  <!-- Start Mirador and open the manifest for card 1 -->
+  <script>
+    Mirador.viewer({
+      id: "viewer",
+      windows: [
+        { manifestId: "https://tommarling22.github.io/satiriki/satiriki-01.json" }
+      ]
+    });
+  </script>
+
+</body>
+</html>
