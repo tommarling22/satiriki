@@ -1,0 +1,78 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://tommarling22.github.io/satiriki/satiriki-02.json",
+  "type": "Manifest",
+  "label": { "en": [ "Satiriki postcard 2: ΑΠΟΦΑΣΕΙΣ ΤΟΥ ΟΗΕ" ] },
+  "items": [
+    {
+      "id": "https://tommarling22.github.io/satiriki/satiriki-02/canvas/front",
+      "type": "Canvas",
+      "label": { "en": [ "Front" ] },
+      "width": 6000,
+      "height": 4000,
+      "items": [
+        {
+          "id": "https://tommarling22.github.io/satiriki/satiriki-02/page/front",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://tommarling22.github.io/satiriki/satiriki-02/annotation/front",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://iiif.archive.org/image/iiif/3/satiriki-01-back%2Fsatiriki-02-front.jpg/full/max/0/default.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 6000,
+                "height": 4000,
+                "service": [
+                  {
+                    "id": "https://iiif.archive.org/image/iiif/3/satiriki-01-back%2Fsatiriki-02-front.jpg",
+                    "type": "ImageService3",
+                    "profile": "level2"
+                  }
+                ]
+              },
+              "target": "https://tommarling22.github.io/satiriki/satiriki-02/canvas/front"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://tommarling22.github.io/satiriki/satiriki-02/canvas/back",
+      "type": "Canvas",
+      "label": { "en": [ "Back" ] },
+      "width": 6000,
+      "height": 4000,
+      "items": [
+        {
+          "id": "https://tommarling22.github.io/satiriki/satiriki-02/page/back",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://tommarling22.github.io/satiriki/satiriki-02/annotation/back",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://iiif.archive.org/image/iiif/3/satiriki-01-back%2Fsatiriki-02-back.jpg/full/max/0/default.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 6000,
+                "height": 4000,
+                "service": [
+                  {
+                    "id": "https://iiif.archive.org/image/iiif/3/satiriki-01-back%2Fsatiriki-02-back.jpg",
+                    "type": "ImageService3",
+                    "profile": "level2"
+                  }
+                ]
+              },
+              "target": "https://tommarling22.github.io/satiriki/satiriki-02/canvas/back"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

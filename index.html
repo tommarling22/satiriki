@@ -12,12 +12,19 @@
   <!-- The Mirador viewer program (version 4.3.0), kept in this folder -->
   <script src="mirador.min.js"></script>
 
-  <!-- Start Mirador and open the manifest for card 1 -->
+  <!-- Start Mirador: open card 1, and list all five cards under the + button -->
   <script>
     Mirador.viewer({
       id: "viewer",
       windows: [
         { manifestId: "https://tommarling22.github.io/satiriki/satiriki-01.json" }
+      ],
+      catalog: [
+        { manifestId: "https://tommarling22.github.io/satiriki/satiriki-01.json" },
+        { manifestId: "https://tommarling22.github.io/satiriki/satiriki-02.json" },
+        { manifestId: "https://tommarling22.github.io/satiriki/satiriki-03.json" },
+        { manifestId: "https://tommarling22.github.io/satiriki/satiriki-04.json" },
+        { manifestId: "https://tommarling22.github.io/satiriki/satiriki-05.json" }
       ]
     });
   </script>
