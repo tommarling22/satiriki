@@ -12,10 +12,11 @@
   <!-- The Mirador viewer program (version 4.3.0), kept in this folder -->
   <script src="mirador.min.js"></script>
 
-  <!-- Start Mirador: open card 1, and list all five cards under the + button -->
+  <!-- Start Mirador: open card 1 with its annotations panel showing, and list all five cards under the + button -->
   <script>
     Mirador.viewer({
       id: "viewer",
+      window: { sideBarOpenByDefault: true, defaultSideBarPanel: "annotations", highlightAllAnnotations: true },
       windows: [
         { manifestId: "https://tommarling22.github.io/satiriki/satiriki-01.json" }
       ],

@@ -37,6 +37,38 @@
             }
           ]
         }
+      ],
+      "annotations": [
+        {
+          "id": "https://tommarling22.github.io/satiriki/satiriki-01/page/front-notes",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://tommarling22.github.io/satiriki/satiriki-01/annotation/kriti",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": {
+                "type": "TextualBody",
+                "language": "en",
+                "format": "text/plain",
+                "value": "ΚΡΗΤΗ = Crete"
+              },
+              "target": "https://tommarling22.github.io/satiriki/satiriki-01/canvas/front#xywh=2350,2195,615,325"
+            },
+            {
+              "id": "https://tommarling22.github.io/satiriki/satiriki-01/annotation/kypros",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": {
+                "type": "TextualBody",
+                "language": "en",
+                "format": "text/plain",
+                "value": "ΚΥΠΡΟΣ = Cyprus"
+              },
+              "target": "https://tommarling22.github.io/satiriki/satiriki-01/canvas/front#xywh=3115,2105,580,465"
+            }
+          ]
+        }
       ]
     },
     {
